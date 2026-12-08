@@ -17,7 +17,7 @@ New AI tools appear every day. The hard part is not finding a tool; it is knowin
 
 ## Categories
 
-**107 categories, 1000 tool entries.** Find your profession or task below.
+**107 categories, 1001 tool entries.** Find your profession or task below.
 
 | Category | Tools |
 |---|---:|
@@ -97,7 +97,7 @@ New AI tools appear every day. The hard part is not finding a tool; it is knowin
 | [Pharmacists](categories/pharmacists.md) | 9 |
 | [Photographers](categories/photographers.md) | 9 |
 | [Podcasters](categories/podcasters.md) | 9 |
-| [Presentations & Slides](categories/presentation-slides.md) | 10 |
+| [Presentations & Slides](categories/presentation-slides.md) | 11 |
 | [Printing & Publishing](categories/printing-publishing.md) | 10 |
 | [Project Management](categories/project-management.md) | 9 |
 | [Psychology](categories/psychology.md) | 9 |

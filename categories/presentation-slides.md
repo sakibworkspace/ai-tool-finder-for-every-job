@@ -7,6 +7,7 @@ Create slides, pitch decks, and presentations quickly with AI.
 | Tool | What it does | Best for | Free / Paid | Difficulty |
 |---|---|---|---|---|
 | [Gamma](https://gamma.app) | Generate presentations, docs and webpages from text | Fast beautiful decks | Free plan; paid plans available | Easy |
+| [Orkas](https://orkas.ai/agents/ppt-maker/?source=gh_sakibfinder) | PptMaker turns briefs and reports into editable PPTX decks inside an open-source, local-first desktop app. Commander coordinates the workflow. | Reviewable team presentations from existing materials | Check website for model and service costs | Medium |
 | [Beautiful.ai](https://www.beautiful.ai) | AI-designed presentation slides | Business presentations | Paid — check website | Easy |
 | [Canva](https://www.canva.com) | Presentation templates and AI design tools | Students and teams | Free plan; paid plans available | Easy |
 | [Microsoft PowerPoint](https://www.microsoft.com/en-us/microsoft-365/powerpoint) | Classic slides with Copilot AI help | Office presentations | Paid — check website | Easy |
